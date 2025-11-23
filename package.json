@@ -1,0 +1,26 @@
+{
+  "name": "bitbucket-slack-bot",
+  "version": "1.0.0",
+  "description": "Custom Bitbucket to Slack integration bot",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "test": "node test-webhook.js",
+    "test:malformed": "node test-malformed-signature.js",
+    "test:missing-data": "node test-missing-payload-data.js",
+    "test:all": "node test-webhook.js && node test-malformed-signature.js && node test-missing-payload-data.js"
+  },
+  "keywords": ["bitbucket", "slack", "webhook", "bot"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2",
+    "axios": "^1.6.2",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}
+
