@@ -12,7 +12,7 @@
     "test:all": "node test-webhook.js && node test-malformed-signature.js && node test-missing-payload-data.js"
   },
   "keywords": ["bitbucket", "slack", "webhook", "bot"],
-  "author": "",
+  "author": "waqas <waqas.jamil47@gmail.com>",
   "license": "ISC",
   "dependencies": {
     "express": "^4.18.2",
